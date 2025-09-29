@@ -1,0 +1,52 @@
+header h1{
+    text-transform: capitalize;
+}
+
+header p{
+    font-size: 12px;
+}
+
+header{
+    line-height: 12px;
+}
+
+body{
+    font-family: sans-serif;
+    text-align: center;
+}
+
+main{
+    background-color: rgba(233, 228, 227, 0.418);
+    padding: 10px;
+    
+}
+
+.order-section{
+    line-height: 25px;
+    border-bottom: 1px solid grey ;
+}
+
+.policy-section{
+    line-height: 25px;
+}
+
+@media(min-width: 412px) {
+    body{
+        font-size: 16px;
+        padding: 10px;
+    }
+}
+
+@media (min-width: 600px) {
+    body{
+        font-size:18px;
+        padding: 20px;
+    }
+}
+
+@media (min-width: 1024px) {
+    body{
+        font-size: 20px;
+        padding: 30px;
+    }
+}
